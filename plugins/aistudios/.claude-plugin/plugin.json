@@ -1,0 +1,9 @@
+{
+  "name": "aistudios",
+  "displayName": "AI STUDIOS",
+  "version": "1.0.0",
+  "description": "Create AI avatar videos, dub videos, and generate images and clips from your AI STUDIOS account.",
+  "author": { "name": "DeepBrain AI", "url": "https://www.aistudios.com" },
+  "homepage": "https://www.aistudios.com",
+  "license": "MIT"
+}

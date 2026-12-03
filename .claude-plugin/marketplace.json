@@ -1,0 +1,15 @@
+{
+  "name": "aistudios",
+  "description": "Official AI STUDIOS plugin: AI avatar videos, dubbing, and image/clip generation through the AI STUDIOS MCP server.",
+  "owner": {
+    "name": "DeepBrain AI",
+    "url": "https://www.aistudios.com"
+  },
+  "plugins": [
+    {
+      "name": "aistudios",
+      "source": "./plugins/aistudios",
+      "description": "Create AI avatar videos, dub videos, and generate images and clips with AI STUDIOS."
+    }
+  ]
+}
